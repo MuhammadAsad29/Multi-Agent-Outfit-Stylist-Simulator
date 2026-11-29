@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Distinct names from the Next font CSS variables, otherwise the theme
+     declaration becomes self-referential (`--font-serif: var(--font-serif)`). */
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+}
+
+:root {
+  --obsidian: #08080b;
+  --champagne: #d4af37;
+  --champagne-light: #f3e5ab;
+}
+
+body {
+  background-color: #08080b;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.12), transparent),
+    radial-gradient(circle at 15% 40%, rgba(168, 130, 62, 0.05), transparent 40%),
+    radial-gradient(circle at 85% 75%, rgba(120, 90, 40, 0.06), transparent 45%);
+  color: #f4f4f5;
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(22, 22, 28, 0.78), rgba(12, 12, 16, 0.88));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.16);
+  box-shadow:
+    0 20px 50px -15px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(18, 18, 23, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f5e6b8 0%, #d4af37 50%, #aa8220 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0c10;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.55);
+}

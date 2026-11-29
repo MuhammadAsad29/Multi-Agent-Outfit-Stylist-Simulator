@@ -1,0 +1,15 @@
+# Keep the deployment bundle small and secret-free.
+# Vercel bundles every reachable file for Python functions, so a local
+# virtualenv here would blow past the function size limit.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+.vercel
+Dockerfile
+.dockerignore
