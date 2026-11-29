@@ -17,9 +17,10 @@
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
 [![Pydantic](https://img.shields.io/badge/Pydantic-v2-E92063?style=for-the-badge&logo=pydantic&logoColor=white)](https://docs.pydantic.dev)
 
-[![Vercel Ready](https://img.shields.io/badge/Vercel-Ready-000000?style=for-the-badge&logo=vercel&logoColor=white)](#deploy-to-vercel)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-D4AF37?style=for-the-badge&logo=vercel&logoColor=white)](https://frontend-tau-ten-46.vercel.app)
+[![API](https://img.shields.io/badge/API-Live-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://multi-agent-outfit-stylist-simulato.vercel.app/api/health)
 [![License](https://img.shields.io/badge/License-MIT-D4AF37?style=for-the-badge)](LICENSE)
-[![Author](https://img.shields.io/badge/GitHub-MuhammadAsad29-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadAsad29)
+[![Repository](https://img.shields.io/badge/Repository-Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadAsad29/Multi-Agent-Outfit-Stylist-Simulator)
 
 <br />
 
@@ -27,6 +28,17 @@
 > *This one is a deliberative system: four rival models, hard cultural constraints, live price evidence, and a full 4×3 cross-examination before anything is recommended.*
 
 </div>
+
+---
+
+## Live Deployment
+
+| Service | URL |
+| :-- | :-- |
+| **Frontend** · Next.js | <https://frontend-tau-ten-46.vercel.app> |
+| **API** · FastAPI | <https://multi-agent-outfit-stylist-simulato.vercel.app> |
+| **Health check** | <https://multi-agent-outfit-stylist-simulato.vercel.app/api/health> |
+| **Repository** | <https://github.com/MuhammadAsad29/Multi-Agent-Outfit-Stylist-Simulator> |
 
 ---
 
@@ -194,7 +206,7 @@ flowchart TB
 ### 1 · Clone
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/MuhammadAsad29/Multi-Agent-Outfit-Stylist-Simulator.git
 cd "Multi-agent Outfit Stylist Simulator"
 ```
 
@@ -284,6 +296,8 @@ Open **<http://localhost:3000>**.
 
 The project ships as **two Vercel projects from one repository** — a Python serverless API and a Next.js frontend. Both are already configured; you only add environment variables.
 
+> **Already deployed:** frontend → <https://frontend-tau-ten-46.vercel.app> · API → <https://multi-agent-outfit-stylist-simulato.vercel.app>. The steps below reproduce this setup from scratch.
+
 > **Why two projects?** Vercel deploys one *root directory* per project. Keeping the API and the UI as separate projects gives each one the correct runtime, its own domain, and independent rollbacks.
 
 ### Step 0 · Push to GitHub
@@ -311,7 +325,7 @@ git push -u origin main
    Groq_API_key         = <your key>
    ```
 
-5. Click **Deploy**, then note the URL, e.g. `https://outfit-council-api.vercel.app`.
+5. Click **Deploy**, then note the URL — this project's API is live at `https://multi-agent-outfit-stylist-simulato.vercel.app`.
 
 **What happens automatically**
 
@@ -326,7 +340,7 @@ git push -u origin main
 **Verify:**
 
 ```bash
-curl https://<backend>.vercel.app/api/health
+curl https://multi-agent-outfit-stylist-simulato.vercel.app/api/health
 ```
 
 You should see `"status": "ok"` with all four providers configured.
@@ -339,8 +353,8 @@ You should see `"status": "ok"` with all four providers configured.
 4. **Environment Variables:**
 
    ```text
-   NEXT_PUBLIC_API_BASE_URL = https://<backend>.vercel.app
-   NEXT_PUBLIC_SITE_URL     = https://<frontend>.vercel.app
+   NEXT_PUBLIC_API_BASE_URL = https://multi-agent-outfit-stylist-simulato.vercel.app
+   NEXT_PUBLIC_SITE_URL     = https://frontend-tau-ten-46.vercel.app
    ```
 
 5. **Deploy.**
@@ -352,7 +366,7 @@ You should see `"status": "ok"` with all four providers configured.
 Back in the **backend** project → **Settings → Environment Variables**, add:
 
 ```text
-CORS_ORIGINS = https://<frontend>.vercel.app
+CORS_ORIGINS = https://frontend-tau-ten-46.vercel.app
 ```
 
 Then **Redeploy** the backend. Preview URLs (`*.vercel.app`) are already covered by `CORS_ORIGIN_REGEX`, so you only list your custom domains.
@@ -527,6 +541,7 @@ These are the decisions that keep a four-provider, twelve-review pipeline from f
 **Muhammad Asad**
 
 [![GitHub](https://img.shields.io/badge/GitHub-MuhammadAsad29-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadAsad29)
+[![Repository](https://img.shields.io/badge/Repository-Multi--Agent--Outfit--Stylist--Simulator-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadAsad29/Multi-Agent-Outfit-Stylist-Simulator)
 
 *Built as an exploration of neuro-symbolic multi-agent systems applied to something people actually care about: what to wear.*
 
