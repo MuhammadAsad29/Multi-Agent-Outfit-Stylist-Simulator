@@ -293,7 +293,7 @@ git init
 git add .
 git commit -m "feat: multi-agent outfit stylist simulator"
 git branch -M main
-git remote add origin https://github.com/MuhammadAsad29/<repo-name>.git
+git remote add origin https://github.com/MuhammadAsad29/Multi-Agent-Outfit-Stylist-Simulator.git
 git push -u origin main
 ```
 
